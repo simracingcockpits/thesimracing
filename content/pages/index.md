@@ -18,7 +18,7 @@ type: PageLayout
 
 Sim racing, short for simulation racing, refers to driving virtual race cars using advanced racing simulators that closely mirror real-world physics. Unlike arcade-style racing games, sim racing emphasizes authentic car behavior, realistic tire models, dynamic weather systems, and laser-scanned race tracks.
 
-Many sim racers use specialized hardware such as force feedback steering wheels, racing pedals, gear shifters, and dedicated sim racing rigs. When combined with professional simulation software, sim racing becomes both a serious hobby and a competitive esport.
+Many sim racers use specialized hardware such as force feedback steering wheels, racing pedals, gear shifters, and dedicated [sim racing](https://simracingcockpits.com/) rigs. When combined with professional simulation software, sim racing becomes both a serious hobby and a competitive esport.
 
 ---
 
